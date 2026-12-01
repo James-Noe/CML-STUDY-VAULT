@@ -1,0 +1,9 @@
+{
+  "id": "remember-scroll-position",
+  "name": "Remember Scroll Position",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Restores your scroll position (and cursor) when you return to a note you were reading or editing.",
+  "author": "noejames7",
+  "isDesktopOnly": false
+}
