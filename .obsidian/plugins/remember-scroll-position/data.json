@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "restoreCursor": true,
+    "maxEntries": 1000
+  },
+  "states": {
+    "01-toolkit-and-campus-switching/LAB-001/SOLUTION.md": {
+      "scroll": 0,
+      "updated": 1797289173888,
+      "cursor": {
+        "from": {
+          "line": 5,
+          "ch": 0
+        },
+        "to": {
+          "line": 5,
+          "ch": 0
+        }
+      }
+    }
+  }
+}
